@@ -1,5 +1,5 @@
 context:
-  version: "0.8.3"
+  version: "0.9.0"
 
 package:
   name: wifit3
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/derv82/wifit3/archive/v${{ version }}.tar.gz
-  sha256: a8c71de79a7b62b1e27aee0f4a7ab7c66795bb3f01ad07b4b9b88484b24b7992
+  sha256: 783bed4785c4ae502dfb0e006ed9ec39420d65441156d8f6188d8dd373d8818d
   patches:
     # build for the native arch only; conda's python and libusb_package are thin.
     - 0001-native-target-arch.patch
